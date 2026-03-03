@@ -1,0 +1,158 @@
+.section {
+    background-color: var(--color-charcoal);
+    position: relative;
+}
+
+.section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, rgba(167, 130, 88, 0.05) 0%, rgba(25, 28, 28, 1) 70%);
+    pointer-events: none;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 10;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.title {
+    font-size: 2.25rem;
+    color: var(--color-white);
+    margin-bottom: 1rem;
+    font-family: var(--font-serif);
+}
+
+.subtitle {
+    color: var(--color-silver);
+    font-size: 1.1rem;
+}
+
+.formWrapper {
+    background: rgba(25, 28, 28, 0.8);
+    border: 1px solid rgba(167, 130, 88, 0.2);
+    border-radius: 4px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+}
+
+.tabs {
+    display: flex;
+    border-bottom: 1px solid rgba(167, 130, 88, 0.2);
+}
+
+.tab {
+    flex: 1;
+    padding: 1.5rem;
+    background: none;
+    border: none;
+    color: var(--color-slate);
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.activeTab {
+    color: var(--color-gold);
+    background: rgba(167, 130, 88, 0.05);
+    box-shadow: inset 0 -2px 0 var(--color-gold);
+}
+
+.formContent {
+    padding: 3rem;
+}
+
+.formTitle {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    color: var(--color-white);
+    margin-bottom: 0.5rem;
+}
+
+.formDesc {
+    color: var(--color-slate);
+    font-size: 0.95rem;
+    margin-bottom: 2.5rem;
+}
+
+.inputGroup {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    color: var(--color-silver);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+}
+
+.numberPlate {
+    background: #fbd304;
+    /* UK Number plate yellow */
+    color: #000;
+    font-family: monospace;
+    font-size: 2rem;
+    text-align: center;
+    padding: 1rem;
+    border: 2px solid #000;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-weight: bold;
+}
+
+.input,
+.select,
+.textarea {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--color-white);
+    padding: 1rem;
+    border-radius: 2px;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+    outline: none;
+    border-color: var(--color-gold);
+}
+
+.select option {
+    background: var(--color-charcoal);
+    color: var(--color-white);
+}
+
+.btnRow {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.nextBtn,
+.submitBtn {
+    flex: 1;
+}
+
+.backBtn {
+    flex: 0 0 120px;
+}

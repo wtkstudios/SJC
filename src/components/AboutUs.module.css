@@ -1,0 +1,136 @@
+.section {
+    background-color: var(--color-charcoal);
+    border-top: 1px solid rgba(167, 130, 88, 0.1);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+@media (min-width: 992px) {
+    .container {
+        grid-template-columns: 1fr 1fr;
+        gap: 6rem;
+    }
+}
+
+.eyebrow {
+    color: var(--color-gold);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.title {
+    font-size: 2.25rem;
+    color: var(--color-white);
+    margin-bottom: 1.5rem;
+    font-family: var(--font-serif);
+}
+
+.divider {
+    width: 60px;
+    height: 2px;
+    background-color: var(--color-gold);
+    margin-bottom: 2rem;
+}
+
+.text {
+    color: var(--color-silver);
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+.stats {
+    display: flex;
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.statItem {
+    display: flex;
+    flex-direction: column;
+}
+
+.statNumber {
+    font-size: 2.5rem;
+    color: var(--color-gold);
+    font-family: var(--font-serif);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.statLabel {
+    color: var(--color-slate);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 600;
+}
+
+.gallery {
+    position: relative;
+    height: 500px;
+    max-width: 500px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+@media (min-width: 992px) {
+    .gallery {
+        margin: 0;
+    }
+}
+
+.imageLarge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 85%;
+    height: 80%;
+    border-radius: 2px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(25, 28, 28, 0.3), rgba(25, 28, 28, 0));
+}
+
+.imageSmall {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 55%;
+    height: 50%;
+    border-radius: 2px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
+    border: 4px solid var(--color-charcoal);
+    z-index: 2;
+}
+
+.goldBorder {
+    position: absolute;
+    top: -4px;
+    left: -4px;
+    width: calc(100% + 8px);
+    height: calc(100% + 8px);
+    border: 1px solid rgba(167, 130, 88, 0.4);
+    pointer-events: none;
+}
+
+.image {
+    object-fit: cover;
+}

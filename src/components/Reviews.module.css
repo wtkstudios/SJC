@@ -1,0 +1,183 @@
+.section {
+    background-color: var(--color-charcoal);
+    border-top: 1px solid rgba(167, 130, 88, 0.1);
+    overflow: hidden;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.title {
+    font-size: 2.25rem;
+    color: var(--color-white);
+    margin-bottom: 1rem;
+    font-family: var(--font-serif);
+}
+
+.ratingBadge {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.score {
+    font-size: 2rem;
+    color: var(--color-gold);
+    font-family: var(--font-serif);
+    line-height: 1;
+}
+
+.stars {
+    display: flex;
+    gap: 0.25rem;
+    color: var(--color-gold);
+}
+
+.starIcon {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+.source {
+    font-size: 0.85rem;
+    color: var(--color-slate);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 600;
+}
+
+.sliderContainer {
+    margin-top: 4rem;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    padding: 1rem 0;
+}
+
+.sliderContainer::before,
+.sliderContainer::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 100px;
+    height: 100%;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.sliderContainer::before {
+    left: 0;
+    background: linear-gradient(to right, var(--color-charcoal) 0%, rgba(25, 28, 28, 0) 100%);
+}
+
+.sliderContainer::after {
+    right: 0;
+    background: linear-gradient(to left, var(--color-charcoal) 0%, rgba(25, 28, 28, 0) 100%);
+}
+
+.sliderTrack {
+    display: flex;
+    gap: 2rem;
+    width: max-content;
+    animation: scroll 40s linear infinite;
+    padding: 0 1rem;
+}
+
+.sliderTrack:hover {
+    animation-play-state: paused;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(167, 130, 88, 0.15);
+    border-radius: 4px;
+    padding: 2rem;
+    width: 350px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.cardHeader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--color-gold);
+    color: var(--color-charcoal);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    font-family: var(--font-serif);
+}
+
+.name {
+    color: var(--color-white);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.date {
+    color: var(--color-slate);
+    font-size: 0.8rem;
+}
+
+.cardStars {
+    display: flex;
+    gap: 0.15rem;
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+}
+
+.smallStar {
+    width: 1rem;
+    height: 1rem;
+}
+
+.text {
+    color: var(--color-silver);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    flex-grow: 1;
+    font-style: italic;
+}
+
+.googleIcon {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    width: 24px;
+    height: 24px;
+    background: #fff;
+    color: #4285F4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(calc(-50% - 1rem));
+    }
+}
